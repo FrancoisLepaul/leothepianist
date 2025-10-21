@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Listen to Leo The Pianist — selected performances, hymns, and favorite recordings.">
+    <link rel="canonical" href="https://example.com/music.html">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Leo The Pianist — Music">
+    <meta property="og:description" content="Selected performances, hymns, and recordings by Leo The Pianist.">
+    <meta property="og:url" content="https://example.com/music.html">
+    <meta property="og:image" content="https://example.com/og-music.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Leo The Pianist — Music">
+    <meta name="twitter:description" content="Selected performances, hymns, and recordings by Leo The Pianist.">
+    <meta name="twitter:image" content="https://example.com/og-music.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <title>Music</title>
+</head>
+<body>
+
+<header>
+    <div class="container">
+    <a href="index.html"><h1 class="logo">LTP</h1></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="music.html" class="active">Music</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+    
+<main>
+    <div class="music-container">
+        <h3>My Favorite Offertory Hymns</h3>
+        <p>Immerse yourself in these two beautiful offertory hymns performed by <strong> Leo The Pianist</strong>. Watch now!</p>
+        <p><strong>!!!REMEMBER TO UNMUTE THE SOUND WHEN WATCHING!!!</strong></p>
+        <iframe 
+            class="autoplay-video"
+            src="https://www.youtube.com/embed/UyA_D-yGhIk?autoplay=0&mute=1&enablejsapi=1&rel=0" 
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="music-container">
+        <h3>Thanks Giving Hymn</h3>
+        <p>This video showcases a beautiful thanks giving hymn (<I>"Ndizabwezanji kwa Ambuye wanga"</I>) perfomed by <strong>Leo</strong> after rehersals.</p>
+        <p><strong>!!!REMEMBER TO UNMUTE THE SOUND WHEN WATCHING!!!</strong></p>
+        <iframe 
+            class="autoplay-video"
+            src="https://www.youtube.com/embed/r-7FCd1QDGw?autoplay=0&mute=1&enablejsapi=1&rel=0" 
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="music-container">
+        <h3>Traditional Hymns - Church Ceremony</h3>
+        <p>Leo performs traditional hymns during a church service. This performance highlights his ability to blend tradition with heartfelt expression.</p>
+        <iframe 
+            class="autoplay-video"
+            src="https://www.youtube.com/embed/2jF6u5DA2k8?autoplay=0&mute=1&enablejsapi=1&rel=0" 
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+</main>
+
+<script>
+    // Detect if an element is in the viewport
+    const videos = document.querySelectorAll('.autoplay-video');
+
+    // Function to create a YouTube Player instance
+    const players = [];
+
+    function createYouTubePlayers() {
+        videos.forEach((iframe, index) => {
+            players[index] = new YT.Player(iframe, {
+                events: {
+                    onReady: () => {
+                        console.log(`Player ${index + 1} is ready`);
+                    },
+                },
+            });
+        });
+    }
+
+    // IntersectionObserver to autoplay/pause videos in the viewport
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            const player = players[index];
+            if (entry.isIntersecting) {
+                // Autoplay the video
+                player.mute(); // Ensures autoplay is allowed across all browsers
+                player.playVideo();
+            } else {
+                // Pause the video
+                player.pauseVideo();
+            }
+        });
+    }, {
+        threshold: 0.5, // Play when 50% of the video is visible
+    });
+
+    // Observe each video
+    function observeVideos() {
+        videos.forEach((video, index) => observer.observe(video));
+    }
+
+    // Load YouTube IFrame API
+    function onYouTubeIframeAPIReady() {
+        createYouTubePlayers();
+        observeVideos();
+    }
+
+    const tag = document.createElement('script');
+    tag.src = "https://www.youtube.com/iframe_api";
+    document.body.appendChild(tag);
+</script>
+    <script src="script.js"></script>
+    
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- About Section -->
+        <div class="footer-about">
+        </div>
+        <!-- Contact Information -->
+        <div class="footer-contact">
+        </div>
+        <!-- Newsletter Signup -->
+        <div class="footer-newsletter">
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <div class="social-media-icons">
+                <a href="https://www.youtube.com/@Leothepianist265" target="_blank" title="YouTube">
+                    <img src="youtube.png" alt="YouTube">
+                </a>
+                <a href="https://web.facebook.com/Leopaulthepianist" target="_blank" title="Facebook">
+                    <img src="facebook.png" alt="Facebook">
+                </a>
+                <a href="https://x.com/francois_lepaul?s=09" target="_blank" title="Twitter">
+                    <img src="Twitter.png" alt="Twitter">
+                </a>
+                <a href="https://www.instagram.com/leo265thepianist?igsh=MWVoZmJqNWZ6ZThjMA==" target="_blank" title="Instagram">
+                    <img src="Instagram.png" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/@leothepianist265?_t=ZM-8xCE3hnHiUg&_r=1" target="_blank" title="TikTok">
+                    <img src="tiktok.png" alt="TikTok">
+                </a>
+                <a href="https://t.me/Leothepianist" target="_blank" title="Telegram">
+                    <img src="telegram.png" alt="Telegram">
+                </a>
+            </div>
+        </div>
+
+    </div>
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Leo The Pianist. All Rights Reserved. | Designed with ❤️ for music.</p>
+        <p>𝕷𝖊𝖔 𝕿𝖍𝖊 𝕻𝖎𝖆𝖓𝖎𝖘𝖙🎹🎼 Creating Harmony, One Performance at a Time👍</p>
+    </div>
+</footer>
+    
+</body>
+</html>

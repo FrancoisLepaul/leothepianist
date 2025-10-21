@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery — photos and videos showcasing performances and events by Leo The Pianist.">
+    <link rel="canonical" href="https://example.com/gallery.html">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Leo The Pianist — Gallery">
+    <meta property="og:description" content="Photos and videos showcasing performances and events by Leo The Pianist.">
+    <meta property="og:url" content="https://example.com/gallery.html">
+    <meta property="og:image" content="https://example.com/og-gallery.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Leo The Pianist — Gallery">
+    <meta name="twitter:description" content="Photos and videos showcasing performances and events by Leo The Pianist.">
+    <meta name="twitter:image" content="https://example.com/og-gallery.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <title>Gallery</title>
+
+</head>
+<body>
+
+<header>
+    <div class="container">
+    <a href="index.html"><h1 class="logo">LTP</h1></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                                <li><a href="music.html">Music</a></li>
+                            <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div> 
+</header>
+    
+    <!-- Social Media Section -->
+<section class="social-media">
+    <h3>Follow Me on Social Media</h3>
+    <div class="social-media-icons">
+                <a href="https://www.youtube.com/channel/UCRiSJh6efnADEmGP2LlJnaQ" target="_blank" title="YouTube">
+                    <img src="youtube.png" alt="YouTube" class="icon-img" loading="lazy" decoding="async">
+                    </a>
+                <a href="https://www.tiktok.com/@leothepianist265?_t=ZM-8xCE3hnHiUg&_r=1" target="_blank" title="TikTok">
+                    <img src="tiktok.png" alt="TikTok" class="icon-img" loading="lazy" decoding="async">
+                </a>
+                <a href="https://web.facebook.com/Leopaulthepianist" target="_blank" title="Facebook">
+                    <img src="facebook.png" alt="Facebook" class="icon-img" loading="lazy" decoding="async">
+                </a>
+                <a href="https://www.instagram.com/leo265thepianist?igsh=MWVoZmJqNWZ6ZThjMA==" target="_blank" title="Instagram">
+                    <img src="Instagram.png" alt="Instagram" class="icon-img" loading="lazy" decoding="async">
+                </a>
+                <a href="https://t.me/Leothepianist" target="_blank" title="Telegram">
+                    <img src="telegram.png" alt="Telegram" class="icon-img" loading="lazy" decoding="async">
+                </a>
+                <a href="https://x.com/francois_lepaul?s=09" target="_blank" title="Twitter">
+                    <img src="Twitter.png" alt="Twitter" class="icon-img" loading="lazy" decoding="async">
+                    </a>
+    </div>
+</section>
+    
+    
+<!-- Video Gallery Section -->
+<section class="gallery">
+    <h3 style="text-align: center;">My Video Gallery</h3>
+    <div class="gallery-container">
+        <!-- Video 1: YouTube -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/UyA_D-yGhIk?rel=0" 
+                title="YouTube video 1" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Video 2: YouTube -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/r-7FCd1QDGw?rel=0" 
+                title="YouTube video 2" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Video 3: YouTube -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/2jF6u5DA2k8?rel=0" 
+                title="YouTube video 3" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Video 4: Facebook -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.facebook.com/plugins/video.php?href=https://web.facebook.com/share/r/1H9StnmuKU/&show_text=0" 
+                title="Facebook video 1" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Video 5: Facebook -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.facebook.com/plugins/video.php?href=https://web.facebook.com/Leopaulthepianist/videos/837844051757917/&show_text=0" 
+                title="Facebook video 2" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Video 6: Facebook -->
+        <div class="video-container">
+            <iframe 
+                src="https://www.facebook.com/plugins/video.php?href=https://web.facebook.com/Leopaulthepianist/videos/162700483539209/&show_text=0" 
+                title="Facebook video 3" 
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- Photo Gallery Section (responsive grid + lightbox) -->
+<section class="photo-gallery">
+    <h3 style="text-align:center; margin-top: 36px;">Photo Gallery</h3>
+    <div class="photo-grid">
+        <!-- Example images: replace with your real filenames -->
+        <button class="photo-thumb" data-src="2.jpg" aria-label="Open Performance 1">
+            <img src="2.jpg" alt="Performance 1" loading="lazy" decoding="async" class="gallery-img">
+        </button>
+        <button class="photo-thumb" data-src="IMG-20240602-WA0008.jpg" aria-label="Open Performance 2">
+            <img src="IMG-20240602-WA0008.jpg" alt="Performance 2" loading="lazy" decoding="async" class="gallery-img">
+        </button>
+        <button class="photo-thumb" data-src="IMG-20240602-WA0010.jpg" aria-label="Open Performance 3">
+            <img src="IMG-20240602-WA0010.jpg" alt="Performance 3" loading="lazy" decoding="async" class="gallery-img">
+        </button>
+        <!-- Add more .photo-thumb items as needed -->
+    </div>
+
+    <!-- Lightbox modal -->
+    <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous">&#10094;</button>
+        <div class="lightbox-content" role="document">
+            <img src="" alt="" class="lightbox-img">
+            <div class="lightbox-caption" aria-hidden="true"></div>
+        </div>
+        <button class="lightbox-next" aria-label="Next">&#10095;</button>
+    </div>
+
+</section>
+
+    
+    <footer class="footer">
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Leo The Pianist. All Rights Reserved. | Designed with ❤️ for music.</p>
+        <p>𝕷𝖊𝖔 𝕿𝖍𝖊 𝕻𝖎𝖆𝖓𝖎𝖘𝖙🎹🎼 Creating Harmony, One Performance at a Time👍</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+    <script src="lightbox.js" defer></script>
+</body>
+</html>
